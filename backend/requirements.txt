@@ -1,0 +1,59 @@
+# ============================================================
+# Project PARAKH — Core MVP Backend Dependencies (Lean Runtime)
+# Optional heavy ML packages: see requirements-ml.txt
+# Dev & test tools: see requirements-dev.txt
+# ============================================================
+
+# --- Core Framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# --- Authentication & Security ---
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.1
+cryptography==44.0.0
+
+# --- PostgreSQL ---
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+psycopg2-binary==2.9.10
+aiosqlite==0.20.0
+
+# --- MongoDB ---
+motor==3.7.0
+pymongo==4.10.1
+certifi>=2024.8.30
+
+# --- Computer Vision & Barcode ---
+opencv-python-headless==4.10.0.84
+numpy>=1.26.4,<2.3.0
+Pillow==11.1.0
+zxing-cpp>=2.2.0
+
+# --- OCR (Google Cloud Vision + CPU ONNX Fallback) ---
+google-cloud-vision==3.9.0
+rapidocr-onnxruntime>=1.3.24
+
+# --- Object Storage (MinIO / S3 & Local Filesystem) ---
+boto3==1.36.2
+aiofiles==24.1.0
+
+# --- PDF Generation ---
+reportlab==4.2.5
+
+# --- HTTP Client ---
+httpx==0.28.1
+
+# --- Rate Limiting ---
+limits==3.14.1
+slowapi==0.1.10
+
+# --- File Validation ---
+filetype==1.2.0
+
+# --- Environment ---
+python-dotenv==1.0.1

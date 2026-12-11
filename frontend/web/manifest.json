@@ -1,0 +1,35 @@
+{
+    "name": "Project PARAKH — Legal Metrology Compliance",
+    "short_name": "PARAKH",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#031631",
+    "theme_color": "#031631",
+    "description": "AI-powered Legal Metrology compliance verification, packaged commodity label scanning, and evidentiary audit portal.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
